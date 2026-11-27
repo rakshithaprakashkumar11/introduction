@@ -10,7 +10,6 @@
 - 📊 Interested in working with data, understanding business problems, and deriving meaningful insights.
 - 🤝 Enjoy collaborating with teams, exploring new technologies, and solving real-world problems.
 - 🎯 Aspiring to build a career in Data Analytics / Business Analytics and grow towards Product Management.
-- 📫 Connect with me on LinkedIn: [Add your LinkedIn URL]
 
 ### Technical Skills
 - **Programming:** Python, Java
